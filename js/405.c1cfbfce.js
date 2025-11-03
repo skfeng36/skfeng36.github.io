@@ -1,0 +1,2 @@
+"use strict";(self["webpackChunkcode"]=self["webpackChunkcode"]||[]).push([[405],{6405:function(t,e,r){r.r(e),r.d(e,{default:function(){return s}});var a=function(){var t=this,e=t._self._c;return e("div",{staticClass:"product-doc"},[e("iframe",{staticStyle:{border:"none"},attrs:{src:t.pdfUrl,width:"100%",height:"800px",frameborder:"0"}})])},o=[],c={name:"ProductDoc",data(){return{pdfUrl:"/company_site/01-35.pdf#toolbar=0&zoom=100",loadFailed:!1}}},d=c,n=r(1656),l=(0,n.A)(d,a,o,!1,null,"b9c446ea",null),s=l.exports}}]);
+//# sourceMappingURL=405.c1cfbfce.js.map
